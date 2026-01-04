@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wordly Dictionary</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js"></script>
+</head>
+<body class="light-theme">
+  <header>
+    <h1>Wordly Dictionary</h1>
+    <button id="theme-toggle">Toggle Dark Theme</button>
+  </header>
+  <main>
+    <form id="search-form">
+      <input type="text" id="word-input" placeholder="Enter a word" required>
+      <button type="submit">Search</button>
+    </form>
+    <div id="results"></div>
+    <div id="error-message" class="hidden"></div>
+    <div id="favorites">
+      <h2>Favorites</h2>
+      <ul id="favorites-list"></ul>
+    </div>
+  </main>
+  
+</body>
+</html>
